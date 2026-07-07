@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* Polices */
+  --font-family-title: var(--font-itim);
+  --font-family-menu: var(--font-montserrat);
+  --font-family-body: var(--font-open-sans);
+
+  /* Palette RentCar */
+  --color-rentcar-navy: #0f172a;
+  --color-rentcar-blue: #1d4ed8;
+  --color-rentcar-sky: #38bdf8;
+  --color-rentcar-accent: #f59e0b;
+  --color-rentcar-light: #f8fafc;
+  --color-rentcar-dark: #1e293b;
+  --color-rentcar-muted: #64748b;
+  --color-rentcar-white: #ffffff;
+}
